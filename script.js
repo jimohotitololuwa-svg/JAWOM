@@ -5,20 +5,21 @@
    ========================================================== */
 const APPS_SCRIPT_URL =
   "https://script.google.com/macros/s/AKfycbzFusRSzLl8H16vVtsPUbILiYZwCbuxhi7lpwCJQcAqAvhvvUlt8EdJpJZZ42TXHuKThg/exec";
+
 // Keep the rolling logo on screen at least this long so people see it
 const MIN_LOADER_MS = 2500;
 
-const UNITS =  [
+const UNITS = [
   "Music and Choir Unit",
   "Multi-Media and Technical Unit",
   "Ushering Unit",
-  "Protocol ",
+  "Protocol and Hospitality Unit",
   "Prayer and Intercessory Unit",
   "Evangelism and Outreach Unit",
   "Sanctuary and Maintenance (Sanitation) Unit",
-  "Children Departments",
-  "Counselling and Follow-up Unit",
-  "Traffic  Unit",
+  "Youth and Children Departments",
+  "Welfare and Follow-up Unit",
+  "Security and Traffic Control Unit",
   "Drama and Creative Arts Unit"
 ];
 
