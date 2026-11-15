@@ -26,49 +26,25 @@ body {
 }
 
 /* ---------- Layout ---------- */
-.page {
-  min-height: 100vh;
-  display: grid;
-  grid-template-columns: minmax(280px, 380px) 1fr;
-}
+.page { min-height: 100vh; }
 
-.brand {
-  background: var(--rose-soft);
-  color: var(--ink);
-  border-right: 4px solid var(--red);
-  padding: 56px 40px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 18px;
-  position: sticky;
-  top: 0;
-  height: 100vh;
+/* Banner: shown in full (never cropped), as a card at the top */
+.banner {
+  max-width: 1000px;
+  margin: 24px auto 0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #5a1208;
+  box-shadow: 0 6px 24px rgba(60, 10, 5, .18);
 }
-
-.brand-logo {
-  width: 190px;
-  height: 190px;
-  object-fit: contain;
-}
-
-.brand h1 {
-  font-family: "Sora", sans-serif;
-  font-size: 2rem;
-  line-height: 1.15;
-  margin: 8px 0 0;
-  color: var(--wine-deep);
-}
-
-.brand p {
-  margin: 0;
-  color: var(--muted);
-  max-width: 30ch;
+.banner img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .form-wrap {
-  padding: 56px 40px;
+  padding: 40px 24px 64px;
   display: flex;
   justify-content: center;
 }
@@ -280,22 +256,8 @@ button { font: inherit; cursor: pointer; border-radius: var(--radius); }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
-  .page { grid-template-columns: 1fr; }
-  .brand {
-    position: static;
-    height: auto;
-    border-right: 0;
-    border-bottom: 4px solid var(--red);
-    padding: 32px 24px;
-    flex-direction: row;
-    align-items: center;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .brand-logo { width: 84px; height: 84px; }
-  .brand h1 { font-size: 1.4rem; margin: 0; }
-  .brand p { display: none; }
-  .form-wrap { padding: 32px 20px 48px; }
+  .banner { margin: 12px 12px 0; border-radius: 12px; }
+  .form-wrap { padding: 28px 18px 48px; }
   .row { flex-direction: column; gap: 0; }
 }
 
