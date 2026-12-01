@@ -12,14 +12,15 @@ const UNITS =  [
   "Music and Choir Unit",
   "Multi-Media and Technical Unit",
   "Ushering Unit",
-  "Protocol ",
+  "Protocol",
   "Prayer and Intercessory Unit",
   "Evangelism and Outreach Unit",
   "Sanctuary and Maintenance (Sanitation) Unit",
   "Children Departments",
   "Counselling and Follow-up Unit",
-  "Traffic  Unit",
-  "Drama and Creative Arts Unit"
+  "Traffic Unit",
+  "Drama and Creative Arts Unit",
+  "Foundation School"
 ];
 
 const OTHERS = "Others";
